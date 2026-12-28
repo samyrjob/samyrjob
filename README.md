@@ -97,9 +97,9 @@ Spring Boot · Angular · Next.js · PostgreSQL · MySQL · Redis · Kafka · Do
 ## 📌 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/samyrjob/Ankillus/pull/5) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
-2. 💪 Opened PR [#5](https://github.com/samyrjob/Ankillus/pull/5) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
-3. 🎉 Merged PR [#4](https://github.com/samyrjob/Ankillus/pull/4) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
-4. 💪 Opened PR [#4](https://github.com/samyrjob/Ankillus/pull/4) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
-5. 🎉 Merged PR [#3](https://github.com/samyrjob/Ankillus/pull/3) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
+1. 🎉 Merged PR [#9](https://github.com/samyrjob/Ankillus/pull/9) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
+2. 💪 Opened PR [#9](https://github.com/samyrjob/Ankillus/pull/9) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
+3. 🎉 Merged PR [#8](https://github.com/samyrjob/Ankillus/pull/8) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
+4. 💪 Opened PR [#8](https://github.com/samyrjob/Ankillus/pull/8) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
+5. 🎉 Merged PR [#7](https://github.com/samyrjob/Ankillus/pull/7) in [samyrjob/Ankillus](https://github.com/samyrjob/Ankillus)
 <!--END_SECTION:activity-->
