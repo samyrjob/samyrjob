@@ -180,7 +180,7 @@
           data-testid="lang-progress"
           x="234.43"
           y="0"
-          width="16.43"
+          width="16.44"
           height="8"
           fill="#00ADD8"
         />
@@ -188,7 +188,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="240.86"
+          x="240.87"
           y="0"
           width="15.23"
           height="8"
@@ -198,7 +198,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="246.09"
+          x="246.1"
           y="0"
           width="13.91"
           height="8"
@@ -246,7 +246,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Go 2.57%
+        Go 2.58%
       </text>
     </g>
   </g><g transform="translate(0, 50)">

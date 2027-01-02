@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Samy Rjob's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 27, Total Commits  : 2757, Total PRs: 819, Total Issues: 169, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 27, Total Commits  : 2767, Total PRs: 820, Total Issues: 169, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 73.38168794118475;
+        stroke-dashoffset: 73.33887520420137;
       }
     }
   
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >819</text>
+      >820</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
